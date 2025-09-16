@@ -1,0 +1,40 @@
+{
+  "name": "mental-wellness-app",
+  "version": "1.0.0",
+  "description": "A mental wellness application to support users in their mental health journey.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "test": "turbo run test"
+  },
+  "dependencies": {
+    "react": "^17.0.2",
+    "next": "^12.0.7",
+    "fastapi": "^0.68.1",
+    "pydantic": "^1.8.2"
+  },
+  "devDependencies": {
+    "eslint": "^7.32.0",
+    "prettier": "^2.5.1",
+    "turbo": "^1.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/mental-wellness-app.git"
+  },
+  "keywords": [
+    "mental",
+    "wellness",
+    "health",
+    "app"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/yourusername/mental-wellness-app/issues"
+  },
+  "homepage": "https://github.com/yourusername/mental-wellness-app#readme"
+}
